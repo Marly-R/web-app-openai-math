@@ -9,7 +9,7 @@ const resultValue = document.getElementById("resultValue");
 const resultLatex = document.getElementById("resultLatex");
 
 // URL de tu MockAPI (ajústala con la que creaste)
-const MOCKAPI_URL = "https://690a3d7e1a446bb9cc21e88c.mockapi.io/apiKeyOpenAI"; 
+const MOCKAPI_URL = "https://690a3d7e1a446bb9cc21e88c.mockapi.io/apiKeyOpenAI/1";
 
 // Función para cargar la API Key desde MockAPI
 async function fetchApiKey() {
@@ -153,3 +153,4 @@ btnClear.addEventListener("click", () => {
   resultLatex.innerHTML =
     '<span class="text-muted">Sin resultado aún…</span>';
 });
+
